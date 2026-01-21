@@ -1,0 +1,157 @@
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ========================================
+# Database
+# ========================================
+*.db
+*.sqlite3
+*.sqlite
+pgdata/
+postgres_data/
+*.sql.gz
+
+# ========================================
+# Environment & Secrets
+# ========================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.pem
+*.key
+credentials.json
+secrets/
+
+# ========================================
+# IDE & Editors
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# Testing & Coverage
+# ========================================
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+coverage.xml
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# ========================================
+# Frontend (Node/React)
+# ========================================
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.next/
+.nuxt/
+out/
+.cache/
+.parcel-cache/
+build/
+
+# ========================================
+# Docker & Containers
+# ========================================
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+.dockerignore
+
+# ========================================
+# Redis & Cache
+# ========================================
+dump.rdb
+redis_data/
+*.rdb
+
+# ========================================
+# Logs & Temp Files
+# ========================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ========================================
+# Alembic (Migrations)
+# ========================================
+alembic/versions/*.pyc
+alembic/__pycache__/
+
+# ========================================
+# Playwright
+# ========================================
+.playwright/
+playwright-report/
+test-results/
+screenshots/
+
+# ========================================
+# OS Generated
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========================================
+# Project Specific
+# ========================================
+# Arquivos sensíveis do projeto
+CHAVES_NECESSARIAS.md
+AVISO_CREDENTIALS.md
+credentials/
+
+# Dados de teste grandes
+dados_brutos_completos.csv
+*.csv.gz
+
+# Backups
+backup/
+*.backup
